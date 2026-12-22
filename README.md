@@ -1,7 +1,7 @@
-# yaroslavsumtsov
+# BIO
 ### Yaroslav Sumtsov
 **B.S. Finance (Advanced Financial Analysis) | David Eccles School of Business, University of Utah**  
-Salt Lake City, UT · [LinkedIn](https://linkedin.com/in/YOUR-PROFILE) · [Email](mailto:YOUR-EMAIL)
+Salt Lake City, UT · [LinkedIn](https://www.linkedin.com/in/yaroslav-sumtsov/) · [Email](yaroslav.sumtsov@utah.edu)
 
 Focused on equity research, corporate valuation, and applying Python and AI agents to institutional financial workflows.
 
