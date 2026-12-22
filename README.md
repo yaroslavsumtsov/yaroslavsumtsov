@@ -11,7 +11,7 @@ Focused on equity research, corporate valuation, and applying Python and AI agen
 
 | Project | Financial Focus | Stack | Sample Output |
 | :--- | :--- | :--- | :--- |
-| **[Multi-Agent Equity Research Tool](https://github.com/yaroslavsumtsov/Equity-research-agent)** | Automates market data retrieval, SEC Form 10-K parsing, and buy-side equity research memo drafting. | Python, `yfinance`, `EdgarTools`, Gemini API | [AAPL Research Memo](https://github.com/yaroslavsumtsovE/Equity-research-agent/blob/main/samples/AAPL_memo.md) |
+| **[Multi-Agent Equity Research Tool](https://github.com/yaroslavsumtsov/Equity-research-agent)** | Automates market data retrieval, SEC Form 10-K parsing, and buy-side equity research memo drafting. | Python, `yfinance`, `EdgarTools`, Gemini API | [AAPL Research Memo](https://github.com/yaroslavsumtsov/Equity-research-agent/blob/main/samples/AAPL_memo.md) |
 | **Automated DCF Valuation Engine** *(In Progress)* | Pulls historical 10-K financials to generate dynamic Excel DCF models with WACC/terminal growth sensitivity tables. | Python, `EdgarTools`, `openpyxl` | *Coming Jan 2027* |
 | **Portfolio Risk & Factor Backtester** *(Planned)* | Evaluates Sharpe ratio, beta, max drawdown, and S&P 500 relative performance across equity portfolios. | Python, `pandas`, `numpy`, `matplotlib` | *Coming Feb 2027* |
 
